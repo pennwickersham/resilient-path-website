@@ -47,7 +47,8 @@ running the script. If a listing URL, ISBN, or page count changes, update the
 index.html              the entire site
 404.html                shown by GitHub Pages for any missing URL (noindex)
 robots.txt              allows everything, points at the sitemap
-sitemap.xml             the one indexable URL; bump <lastmod> when index.html changes
+articles/               patient articles, their list page and articles.css; add new ones to sitemap.xml
+sitemap.xml             all indexable URLs; bump <lastmod> when a page changes
 favicon.ico             16/32/48px, cut from images/mark.jpg
 apple-touch-icon.png    180px, cut from images/mark.jpg
 images/
